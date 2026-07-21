@@ -1,0 +1,2097 @@
+/* =====================================
+   HAPPY BIRTHDAY SAMAIRA
+   CSS CHUNK 1
+   RESET + GLOBAL + BACKGROUND
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:
+    radial-gradient(circle at top,
+    #3b1b5a,
+    #12001f 45%,
+    #05000a);
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+
+/* GOOGLE FONT STYLE */
+
+h1,h2{
+
+    font-family:'Playfair Display',serif;
+
+}
+
+
+p{
+
+    line-height:1.8;
+
+    font-size:16px;
+
+}
+
+
+
+/* =====================================
+   GALAXY BACKGROUND
+===================================== */
+
+
+#galaxy{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-5;
+
+    overflow:hidden;
+
+}
+
+
+#nebula{
+
+    position:absolute;
+
+    width:600px;
+
+    height:600px;
+
+    background:
+    radial-gradient(circle,
+    rgba(255,120,200,.35),
+    transparent 65%);
+
+    top:-200px;
+
+    left:-150px;
+
+    filter:blur(50px);
+
+}
+
+
+
+#moon{
+
+    position:absolute;
+
+    width:140px;
+
+    height:140px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle at 30% 30%,
+    white,
+    #ddd);
+
+    top:100px;
+
+    right:100px;
+
+    box-shadow:
+    0 0 60px rgba(255,255,255,.7);
+
+}
+
+
+
+#stars{
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:
+    80px 80px;
+
+    opacity:.5;
+
+}
+
+
+
+#particles{
+
+    position:absolute;
+
+    inset:0;
+
+}
+/* =====================================
+   CSS CHUNK 2
+   LOADER + NAVBAR + HERO SECTION
+===================================== */
+
+
+/* =========================
+   LOADER
+========================= */
+
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#05000a;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+    animation:loaderHide 2.5s forwards;
+
+}
+
+
+
+.loader-center{
+
+    text-align:center;
+
+}
+
+
+
+.loader-star{
+
+    font-size:70px;
+
+    color:#ffd6f7;
+
+    animation:rotateStar 2s infinite;
+
+}
+
+
+
+.loader-center h2{
+
+    margin-top:20px;
+
+    font-size:25px;
+
+    color:white;
+
+}
+
+
+
+@keyframes rotateStar{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+@keyframes loaderHide{
+
+    0%,80%{
+
+        opacity:1;
+
+        visibility:visible;
+
+    }
+
+    100%{
+
+        opacity:0;
+
+        visibility:hidden;
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+
+nav{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    padding:20px 50px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    z-index:100;
+
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+}
+
+
+
+.logo{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:35px;
+
+    color:#ffd6f7;
+
+}
+
+
+
+.chapter{
+
+    font-size:14px;
+
+    opacity:.8;
+
+}
+
+
+
+
+
+/* =========================
+   HERO
+========================= */
+
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:100px 20px;
+
+}
+
+
+
+.hero-content{
+
+    max-width:800px;
+
+}
+
+
+
+.small-title{
+
+    font-size:18px;
+
+    letter-spacing:3px;
+
+    color:#ffc8eb;
+
+}
+
+
+
+.hero h1{
+
+    font-size:80px;
+
+    margin:20px 0;
+
+}
+
+
+
+.hero h2{
+
+    font-size:45px;
+
+    color:#ffd6f7;
+
+}
+
+
+
+.subtitle{
+
+    margin:30px auto;
+
+    font-size:20px;
+
+}
+
+
+
+#startBtn{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(45deg,#ff6bb5,#ffb6e6);
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#startBtn:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.scroll-indicator{
+
+    position:absolute;
+
+    bottom:30px;
+
+    font-size:35px;
+
+    animation:bounce 1.5s infinite;
+
+}
+
+
+
+@keyframes bounce{
+
+    50%{
+
+        transform:translateY(15px);
+
+    }
+
+}
+/* =====================================
+   CSS CHUNK 3
+   GLASS CHAPTERS + CARDS + FLOWERS + CATS
+===================================== */
+
+
+/* =========================
+   ALL CHAPTER SECTIONS
+========================= */
+
+
+.glass{
+
+    width:90%;
+
+    max-width:1000px;
+
+    margin:100px auto;
+
+    padding:60px 50px;
+
+    border-radius:35px;
+
+
+    background:
+
+    rgba(255,255,255,0.08);
+
+
+    backdrop-filter:
+
+    blur(20px);
+
+
+    border:
+
+    1px solid
+
+    rgba(255,255,255,.15);
+
+
+    box-shadow:
+
+    0 20px 60px
+
+    rgba(0,0,0,.4);
+
+
+    text-align:center;
+
+
+}
+
+
+
+.chapter-section{
+
+    min-height:400px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+.chapter-number{
+
+    color:#ffb6e6;
+
+    letter-spacing:3px;
+
+    font-size:14px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.chapter-section h2{
+
+    font-size:45px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.chapter-section p{
+
+    max-width:700px;
+
+    font-size:18px;
+
+}
+
+
+
+
+
+/* =========================
+   QUOTE
+========================= */
+
+
+blockquote{
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-left:4px solid #ff9bd2;
+
+    font-style:italic;
+
+    font-size:22px;
+
+    background:
+
+    rgba(255,255,255,.05);
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* =========================
+   FLOWER FIELD
+========================= */
+
+
+.flower-field{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+
+
+.flower{
+
+    font-size:60px;
+
+    animation:flowerFloat 3s infinite ease-in-out;
+
+}
+
+
+
+.flower:nth-child(even){
+
+    animation-delay:.5s;
+
+}
+
+
+
+@keyframes flowerFloat{
+
+    50%{
+
+        transform:
+
+        translateY(-20px);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* =========================
+   MOON MESSAGE
+========================= */
+
+
+.moon-message{
+
+    margin-top:40px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:
+
+    rgba(255,255,255,.08);
+
+    font-size:20px;
+
+    font-style:italic;
+
+}
+
+
+
+
+
+/* =========================
+   CAT CARDS
+========================= */
+
+
+.cat-row{
+
+    display:flex;
+
+    gap:30px;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    margin-top:40px;
+
+}
+
+
+
+.cat-card{
+
+    width:250px;
+
+    padding:30px;
+
+    border-radius:30px;
+
+
+    background:
+
+    rgba(255,255,255,.1);
+
+
+    font-size:45px;
+
+
+    transition:.4s;
+
+
+}
+
+
+
+.cat-card p{
+
+    font-size:16px;
+
+    margin-top:20px;
+
+}
+
+
+
+.cat-card:hover{
+
+    transform:
+
+    translateY(-15px)
+
+    scale(1.05);
+
+
+}
+/* =====================================
+   CSS CHUNK 4
+   PROMISE + REASONS + GALLERY + CAKE
+===================================== */
+
+
+/* =========================
+   PROMISE BOX
+========================= */
+
+
+.promise-box{
+
+    width:80%;
+
+    margin:25px auto;
+
+    padding:30px;
+
+    border-radius:25px;
+
+
+    background:
+
+    rgba(255,255,255,.08);
+
+
+    border:
+
+    1px solid
+
+    rgba(255,255,255,.15);
+
+
+    transition:.4s;
+
+}
+
+
+
+.promise-box:hover{
+
+    transform:translateY(-10px);
+
+    background:
+
+    rgba(255,255,255,.15);
+
+}
+
+
+
+
+
+/* =========================
+   REASON GRID
+========================= */
+
+
+.reason-grid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(3,1fr);
+
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+
+
+.reason-card{
+
+    padding:35px 25px;
+
+    border-radius:30px;
+
+
+    background:
+
+    rgba(255,255,255,.1);
+
+
+    transition:.4s;
+
+
+    font-size:35px;
+
+}
+
+
+
+.reason-card h3{
+
+    margin:20px 0 10px;
+
+    font-size:25px;
+
+}
+
+
+
+.reason-card p{
+
+    font-size:15px;
+
+}
+
+
+
+.reason-card:hover{
+
+    transform:
+
+    translateY(-15px);
+
+}
+
+
+
+
+
+/* =========================
+   PHOTO GALLERY
+========================= */
+
+
+.photo-frame{
+
+    width:350px;
+
+    margin:40px auto;
+
+    padding:15px;
+
+
+    border-radius:30px;
+
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff9bd2,
+
+    #ffd6f7
+
+    );
+
+
+    box-shadow:
+
+    0 0 40px
+
+    rgba(255,150,220,.5);
+
+}
+
+
+
+.photo-frame img{
+
+    width:100%;
+
+    display:block;
+
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+
+
+/* =========================
+   CAKE
+========================= */
+
+
+.cake{
+
+    font-size:100px;
+
+    margin:40px;
+
+
+    cursor:pointer;
+
+
+    animation:
+
+    cakeBounce 2s infinite;
+
+}
+
+
+
+@keyframes cakeBounce{
+
+
+    50%{
+
+        transform:
+
+        translateY(-20px);
+
+    }
+
+
+}
+
+
+
+#cakeBtn{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff6bb5,
+
+    #ffb6e6
+
+    );
+
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+
+#cakeBtn:hover{
+
+    transform:scale(1.08);
+
+}
+/* =====================================
+   CSS CHUNK 5
+   FIREWORKS + PROPOSAL + DATE PAGE
+===================================== */
+
+
+/* =========================
+   FIREWORK AREA
+========================= */
+
+
+#fireworkArea{
+
+    height:300px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    margin-top:40px;
+
+}
+
+
+
+.firework{
+
+    position:absolute;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    animation:
+
+    explode 1.5s infinite;
+
+}
+
+
+
+@keyframes explode{
+
+    0%{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        scale(15);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   PROPOSAL SECTION
+========================= */
+
+
+#proposal h2{
+
+    font-size:55px;
+
+}
+
+
+
+.proposal-buttons{
+
+    margin-top:40px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:30px;
+
+}
+
+
+
+#yesBtn,
+#noBtn{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#yesBtn{
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff4f9a,
+
+    #ffb6e6
+
+    );
+
+
+    color:white;
+
+}
+
+
+
+#noBtn{
+
+    background:
+
+    rgba(255,255,255,.15);
+
+    color:white;
+
+}
+
+
+
+#yesBtn:hover{
+
+    transform:
+
+    scale(1.1);
+
+}
+
+
+
+#noBtn:hover{
+
+    transform:
+
+    translateX(20px);
+
+}
+
+
+
+
+
+/* =========================
+   DATE PAGE
+========================= */
+
+
+.hidden{
+
+    display:none;
+
+}
+
+
+
+#dateInput{
+
+    margin:30px;
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:20px;
+
+    font-size:18px;
+
+}
+
+
+
+#saveDate{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff6bb5,
+
+    #ffb6e6
+
+    );
+
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+}
+
+
+
+#savedDate{
+
+    margin-top:30px;
+
+    color:#ffd6f7;
+
+    font-size:25px;
+
+}
+/* =====================================
+   CSS CHUNK 6
+   FOOTER + EFFECTS + RESPONSIVE
+===================================== */
+
+
+/* =========================
+   FOOTER
+========================= */
+
+
+footer{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+    margin-top:100px;
+
+
+    background:
+
+    rgba(255,255,255,.05);
+
+
+    backdrop-filter:
+
+    blur(15px);
+
+}
+
+
+
+footer h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:45px;
+
+    color:#ffd6f7;
+
+}
+
+
+
+footer p{
+
+    margin-top:15px;
+
+    opacity:.8;
+
+}
+
+
+
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+
+.floating-heart{
+
+    position:fixed;
+
+    font-size:25px;
+
+    pointer-events:none;
+
+    animation:
+
+    heartFloat 3s forwards;
+
+    z-index:9999;
+
+}
+
+
+
+@keyframes heartFloat{
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        scale(1);
+
+        opacity:1;
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(-200px)
+
+        scale(1.8);
+
+        opacity:0;
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   CONFETTI
+========================= */
+
+
+.confetti{
+
+    position:fixed;
+
+    top:-20px;
+
+    width:12px;
+
+    height:12px;
+
+
+    background:
+
+    linear-gradient(
+
+    45deg,
+
+    #ff9bd2,
+
+    #fff
+
+    );
+
+
+    animation:
+
+    confettiFall 5s linear forwards;
+
+
+    z-index:9999;
+
+}
+
+
+
+@keyframes confettiFall{
+
+
+    0%{
+
+        transform:
+
+        translateY(0)
+
+        rotate(0deg);
+
+    }
+
+
+    100%{
+
+        transform:
+
+        translateY(100vh)
+
+        rotate(720deg);
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   GLOW EFFECT
+========================= */
+
+
+.glow{
+
+    animation:
+
+    glowPulse 2s infinite;
+
+}
+
+
+
+@keyframes glowPulse{
+
+
+    50%{
+
+        box-shadow:
+
+        0 0 60px
+
+        rgba(255,150,220,.6);
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+
+@media(max-width:768px){
+
+
+nav{
+
+    padding:15px 20px;
+
+}
+
+
+
+.logo{
+
+    font-size:28px;
+
+}
+
+
+
+.chapter{
+
+    font-size:12px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:50px;
+
+}
+
+
+
+.hero h2{
+
+    font-size:32px;
+
+}
+
+
+
+.glass{
+
+    width:92%;
+
+    padding:40px 25px;
+
+}
+
+
+
+.chapter-section h2{
+
+    font-size:35px;
+
+}
+
+
+
+.reason-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+
+.photo-frame{
+
+    width:90%;
+
+}
+
+
+
+.cat-card{
+
+    width:100%;
+
+}
+
+
+
+.proposal-buttons{
+
+    flex-direction:column;
+
+}
+
+
+
+}
+/* =====================================
+   CSS CHUNK 7
+   EXTRA ANIMATIONS + REVEAL EFFECTS
+===================================== */
+
+
+/* =========================
+   SECTION REVEAL
+========================= */
+
+
+.chapter-section{
+
+    opacity:0;
+
+    transform:
+
+    translateY(60px);
+
+
+    animation:
+
+    sectionReveal 1s forwards;
+
+
+}
+
+
+
+@keyframes sectionReveal{
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   TEXT SHINE EFFECT
+========================= */
+
+
+.hero h1,
+.hero h2{
+
+
+    background:
+
+    linear-gradient(
+
+    90deg,
+
+    #ffffff,
+
+    #ffd6f7,
+
+    #ffffff
+
+    );
+
+
+    background-size:200%;
+
+
+    -webkit-background-clip:text;
+
+    color:transparent;
+
+
+    animation:
+
+    shineText 4s infinite;
+
+}
+
+
+
+@keyframes shineText{
+
+
+    0%{
+
+        background-position:
+
+        200% center;
+
+    }
+
+
+    100%{
+
+        background-position:
+
+        -200% center;
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   BUTTON GLOW
+========================= */
+
+
+button{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+button::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+
+    width:100%;
+
+    height:100%;
+
+
+    background:
+
+    rgba(255,255,255,.25);
+
+
+    transition:.5s;
+
+}
+
+
+
+button:hover::before{
+
+    left:100%;
+
+}
+
+
+
+
+
+/* =========================
+   SMOOTH CARD HOVER
+========================= */
+
+
+.glass:hover{
+
+    transform:
+
+    translateY(-8px);
+
+
+    transition:.5s;
+
+}
+
+
+
+
+
+/* =========================
+   IMAGE ANIMATION
+========================= */
+
+
+.photo-frame{
+
+    animation:
+
+    photoFloat 4s infinite ease-in-out;
+
+}
+
+
+
+@keyframes photoFloat{
+
+
+    50%{
+
+        transform:
+
+        translateY(-15px);
+
+    }
+
+
+}
+
+
+
+
+
+/* =========================
+   STAR TWINKLE
+========================= */
+
+
+#stars{
+
+    animation:
+
+    starMove 10s infinite linear;
+
+}
+
+
+
+@keyframes starMove{
+
+
+    from{
+
+        transform:
+
+        translateY(0);
+
+    }
+
+
+    to{
+
+        transform:
+
+        translateY(-100px);
+
+    }
+
+}
+/* =====================================
+   CSS CHUNK 8
+   FINAL POLISH + EXTRA DETAILS
+===================================== */
+
+
+/* =========================
+   UNIVERSAL TRANSITIONS
+========================= */
+
+
+*{
+
+    transition:
+
+    color .3s ease,
+
+    background .3s ease,
+
+    transform .3s ease;
+
+}
+
+
+
+
+
+/* =========================
+   START BUTTON PULSE
+========================= */
+
+
+#startBtn{
+
+    animation:
+
+    buttonPulse 2s infinite;
+
+}
+
+
+
+@keyframes buttonPulse{
+
+
+    0%{
+
+        box-shadow:
+
+        0 0 0 0
+
+        rgba(255,150,220,.6);
+
+    }
+
+
+    70%{
+
+        box-shadow:
+
+        0 0 0 20px
+
+        rgba(255,150,220,0);
+
+    }
+
+
+    100%{
+
+        box-shadow:
+
+        0 0 0 0
+
+        rgba(255,150,220,0);
+
+    }
+
+}
+
+
+
+
+
+/* =========================
+   DATE INPUT STYLE
+========================= */
+
+
+input[type="date"]{
+
+
+    background:
+
+    rgba(255,255,255,.9);
+
+
+    color:#333;
+
+
+}
+
+
+
+input[type="date"]::-webkit-calendar-picker-indicator{
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* =========================
+   SELECTION COLOR
+========================= */
+
+
+::selection{
+
+    background:#ff9bd2;
+
+    color:white;
+
+}
+
+
+
+
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+
+
+::-webkit-scrollbar-track{
+
+    background:#08000f;
+
+}
+
+
+
+::-webkit-scrollbar-thumb{
+
+    background:
+
+    linear-gradient(
+
+    #ff6bb5,
+
+    #ffd6f7
+
+    );
+
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* =========================
+   SMALL SCREEN FIX
+========================= */
+
+
+@media(max-width:480px){
+
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+
+
+.hero h2{
+
+    font-size:28px;
+
+}
+
+
+
+.chapter-section p{
+
+    font-size:15px;
+
+}
+
+
+
+.chapter-number{
+
+    font-size:12px;
+
+}
+
+
+
+#moon{
+
+    width:90px;
+
+    height:90px;
+
+    right:30px;
+
+}
+
+
+}
+
+
+
+
+
+/* =========================
+   FINAL BODY POLISH
+========================= */
+
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+
+    pointer-events:none;
+
+
+    background:
+
+    radial-gradient(
+
+    circle,
+
+    transparent 50%,
+
+    rgba(0,0,0,.35)
+
+    );
+
+
+    z-index:999;
+
+}
+/* =========================
+   FIREWORK FIX
+========================= */
+
+#fireworkArea{
+    min-height:350px;
+    position:relative;
+    overflow:hidden;
+}
+
+
+.firework{
+    position:absolute;
+    width:15px;
+    height:15px;
+    background:white;
+    border-radius:50%;
+    box-shadow:
+    0 0 20px white,
+    0 0 40px pink;
+
+    animation:boom 1s forwards;
+}
+
+
+@keyframes boom{
+
+    from{
+        transform:scale(1);
+        opacity:1;
+    }
+
+    to{
+        transform:scale(15);
+        opacity:0;
+    }
+
+}
